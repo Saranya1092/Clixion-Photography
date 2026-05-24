@@ -1,0 +1,60 @@
+# ========================
+# Dependencies
+# ========================
+node_modules/
+package-lock.json
+
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ========================
+# Build Output
+# ========================
+/build
+/dist
+/.next
+/out
+
+# ========================
+# Large Image Assets (Photography)
+# Excluded to keep repo under GitHub limits
+# ========================
+src/assets/images/Events/
+src/assets/Brochure.pdf
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ========================
+# Debug & Logs
+# ========================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# ========================
+# Misc
+# ========================
+*.tgz
+.cache
+.temp
